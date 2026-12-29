@@ -1,0 +1,26 @@
+{
+  "format": 1,
+  "stand": 1,
+  "werte": [
+    {"art": "mindestlohn_stunde", "einheit": "cent", "wert": 1241, "gilt_ab": "2024-01-01", "geprueft_bis": "2024-12-31", "fundstelle": "BGBl. 2023 I Nr. 321"},
+    {"art": "mindestlohn_stunde", "einheit": "cent", "wert": 1282, "gilt_ab": "2025-01-01", "geprueft_bis": "2025-12-31", "fundstelle": "BGBl. 2023 I Nr. 321"},
+    {"art": "mindestlohn_stunde", "einheit": "cent", "wert": 1390, "gilt_ab": "2026-01-01", "geprueft_bis": "2026-12-31", "fundstelle": "BGBl. 2025 I Nr. 268"},
+    {"art": "mindestlohn_stunde", "einheit": "cent", "wert": 1460, "gilt_ab": "2027-01-01", "geprueft_bis": "2027-12-31", "fundstelle": "BGBl. 2025 I Nr. 268"},
+    {"art": "minijob_monat", "einheit": "cent", "wert": 53800, "gilt_ab": "2024-01-01", "geprueft_bis": "2024-12-31", "fundstelle": "BAnz AT 07.12.2023 B1, § 8 Abs. 1a SGB IV"},
+    {"art": "minijob_monat", "einheit": "cent", "wert": 55600, "gilt_ab": "2025-01-01", "geprueft_bis": "2025-12-31", "fundstelle": "BAnz AT 07.12.2023 B1, § 8 Abs. 1a SGB IV"},
+    {"art": "minijob_monat", "einheit": "cent", "wert": 60300, "gilt_ab": "2026-01-01", "geprueft_bis": "2026-12-31", "fundstelle": "BAnz AT 20.11.2025 B1, § 8 Abs. 1a SGB IV"},
+    {"art": "minijob_monat", "einheit": "cent", "wert": 63300, "gilt_ab": "2027-01-01", "geprueft_bis": "2027-12-31", "fundstelle": "BAnz AT 20.11.2025 B1, § 8 Abs. 1a SGB IV"},
+    {"art": "midijob_monat", "einheit": "cent", "wert": 200000, "gilt_ab": "2023-01-01", "geprueft_bis": "2027-12-31", "fundstelle": "BGBl. 2022 I S. 1985, § 20 Abs. 2 SGB IV"},
+    {"art": "kurzfristig_jahr", "einheit": "tage", "wert": 70, "gilt_ab": "2026-01-01", "geprueft_bis": "2027-12-31", "fundstelle": "§ 8 Abs. 1 Nr. 2 SGB IV"},
+    {"art": "werkstudent_woche", "einheit": "minuten", "wert": 1200, "gilt_ab": "2026-01-01", "geprueft_bis": "2026-12-31", "fundstelle": "§ 6 Abs. 1 Nr. 3 SGB V, Auslegung der Sozialversicherungsträger"},
+    {"art": "kleinunternehmer_vorjahr", "einheit": "cent", "wert": 2500000, "gilt_ab": "2025-01-01", "geprueft_bis": "2027-12-31", "fundstelle": "BGBl. 2024 I Nr. 387, § 19 Abs. 1 UStG"},
+    {"art": "kleinunternehmer_laufend", "einheit": "cent", "wert": 10000000, "gilt_ab": "2025-01-01", "geprueft_bis": "2027-12-31", "fundstelle": "BGBl. 2024 I Nr. 387, § 19 Abs. 1 UStG"},
+    {"art": "uebungsleiter_jahr", "einheit": "cent", "wert": 330000, "gilt_ab": "2026-01-01", "geprueft_bis": "2027-12-31", "fundstelle": "BGBl. 2025 I Nr. 363, § 3 Nr. 26 EStG"},
+    {"art": "ehrenamt_jahr", "einheit": "cent", "wert": 96000, "gilt_ab": "2026-01-01", "geprueft_bis": "2027-12-31", "fundstelle": "BGBl. 2025 I Nr. 363, § 3 Nr. 26a EStG"},
+    {"art": "gwg_netto", "einheit": "cent", "wert": 80000, "gilt_ab": "2018-01-01", "geprueft_bis": "2027-12-31", "fundstelle": "BGBl. 2017 I S. 2074, § 6 Abs. 2 EStG"},
+    {"art": "kilometer_pkw", "einheit": "cent", "wert": 30, "gilt_ab": "2026-01-01", "geprueft_bis": "2027-12-31", "fundstelle": "§ 9 Abs. 1 Satz 3 Nr. 4a EStG, § 5 Abs. 2 BRKG"},
+    {"art": "soli_freigrenze_jahr", "einheit": "cent", "wert": 2035000, "gilt_ab": "2026-01-01", "geprueft_bis": "2026-12-31", "fundstelle": "BGBl. 2024 I Nr. 449, § 3 Abs. 3 SolzG 1995"},
+    {"art": "soli_satz", "einheit": "promille", "wert": 55, "gilt_ab": "2021-01-01", "geprueft_bis": "2026-12-31", "fundstelle": "§ 4 Satz 1 SolzG 1995"},
+    {"art": "soli_milderung", "einheit": "promille", "wert": 119, "gilt_ab": "2021-01-01", "geprueft_bis": "2026-12-31", "fundstelle": "BGBl. 2019 I S. 2115, § 4 Satz 2 SolzG 1995"}
+  ]
+}
