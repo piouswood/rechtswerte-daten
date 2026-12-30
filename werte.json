@@ -1,6 +1,6 @@
 {
   "format": 1,
-  "stand": 1,
+  "stand": 2,
   "werte": [
     {"art": "mindestlohn_stunde", "einheit": "cent", "wert": 1241, "gilt_ab": "2024-01-01", "geprueft_bis": "2024-12-31", "fundstelle": "BGBl. 2023 I Nr. 321"},
     {"art": "mindestlohn_stunde", "einheit": "cent", "wert": 1282, "gilt_ab": "2025-01-01", "geprueft_bis": "2025-12-31", "fundstelle": "BGBl. 2023 I Nr. 321"},
@@ -19,8 +19,8 @@
     {"art": "ehrenamt_jahr", "einheit": "cent", "wert": 96000, "gilt_ab": "2026-01-01", "geprueft_bis": "2027-12-31", "fundstelle": "BGBl. 2025 I Nr. 363, § 3 Nr. 26a EStG"},
     {"art": "gwg_netto", "einheit": "cent", "wert": 80000, "gilt_ab": "2018-01-01", "geprueft_bis": "2027-12-31", "fundstelle": "BGBl. 2017 I S. 2074, § 6 Abs. 2 EStG"},
     {"art": "kilometer_pkw", "einheit": "cent", "wert": 30, "gilt_ab": "2026-01-01", "geprueft_bis": "2027-12-31", "fundstelle": "§ 9 Abs. 1 Satz 3 Nr. 4a EStG, § 5 Abs. 2 BRKG"},
-    {"art": "soli_freigrenze_jahr", "einheit": "cent", "wert": 2035000, "gilt_ab": "2026-01-01", "geprueft_bis": "2026-12-31", "fundstelle": "BGBl. 2024 I Nr. 449, § 3 Abs. 3 SolzG 1995"},
-    {"art": "soli_satz", "einheit": "promille", "wert": 55, "gilt_ab": "2021-01-01", "geprueft_bis": "2026-12-31", "fundstelle": "§ 4 Satz 1 SolzG 1995"},
-    {"art": "soli_milderung", "einheit": "promille", "wert": 119, "gilt_ab": "2021-01-01", "geprueft_bis": "2026-12-31", "fundstelle": "BGBl. 2019 I S. 2115, § 4 Satz 2 SolzG 1995"}
+    {"art": "soli_freigrenze_jahr", "einheit": "cent", "wert": 2035000, "gilt_ab": "2026-01-01", "geprueft_bis": "2027-12-31", "fundstelle": "BGBl. 2024 I Nr. 449, § 3 Abs. 3 SolzG 1995"},
+    {"art": "soli_satz", "einheit": "promille", "wert": 55, "gilt_ab": "2021-01-01", "geprueft_bis": "2027-12-31", "fundstelle": "§ 4 Satz 1 SolzG 1995"},
+    {"art": "soli_milderung", "einheit": "promille", "wert": 119, "gilt_ab": "2021-01-01", "geprueft_bis": "2027-12-31", "fundstelle": "BGBl. 2019 I S. 2115, § 4 Satz 2 SolzG 1995"}
   ]
 }

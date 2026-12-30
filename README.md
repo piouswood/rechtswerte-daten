@@ -42,6 +42,4 @@ Der gültige Wert an einem Tag ist der mit dem spätesten `gilt_ab`, das nicht n
 
 ## Noch nicht für 2027 bestätigt
 
-- Solidaritätszuschlag: Über die für 2027 geplante Einkommensteuerreform war am 29.12.2026 noch
-  nicht entschieden.
 - `werkstudent_woche`: Es ist keine Änderung bekannt, eine amtliche Bestätigung für 2027 fehlt aber.
